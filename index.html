@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cerdas Academy — Bimbingan Belajar Terbaik</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">✦</span>
+      <span class="logo-text">Cerdas<em>Academy</em></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#programs">Program</a></li>
+      <li><a href="#why">Keunggulan</a></li>
+      <li><a href="#testimonials">Testimoni</a></li>
+      <li><a href="#pricing">Harga</a></li>
+    </ul>
+    <a href="#daftar" class="nav-cta">Daftar Sekarang</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#programs" class="mob-link">Program</a></li>
+      <li><a href="#why" class="mob-link">Keunggulan</a></li>
+      <li><a href="#testimonials" class="mob-link">Testimoni</a></li>
+      <li><a href="#pricing" class="mob-link">Harga</a></li>
+      <li><a href="#daftar" class="mob-link cta-mob">Daftar Sekarang</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Terpercaya sejak 2010 · 15.000+ Alumni
+      </div>
+      <h1 class="hero-title reveal">
+        Raih Prestasi<br/>
+        <em>Impianmu</em><br/>
+        <span class="title-outline">Bersama Kami</span>
+      </h1>
+      <p class="hero-desc reveal">
+        Bimbingan belajar intensif dengan metode teruji, pengajar berpengalaman,
+        dan lingkungan belajar yang mendukung untuk mewujudkan potensi terbaikmu.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#daftar" class="btn-primary">
+          Mulai Belajar
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#programs" class="btn-ghost">Lihat Program</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat-item">
+          <span class="stat-num" data-target="15000">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">Alumni Sukses</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="98">0</span>
+          <span class="stat-plus">%</span>
+          <span class="stat-label">Tingkat Kelulusan</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="200">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">Pengajar Expert</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="visual-card main-card">
+        <div class="card-header">
+          <div class="card-avatar">🎓</div>
+          <div>
+            <div class="card-name">Anisa Rahmawati</div>
+            <div class="card-sub">UTBK Score: 780 / 1000</div>
+          </div>
+          <div class="card-badge-green">Top 1%</div>
+        </div>
+        <div class="card-progress-list">
+          <div class="progress-row">
+            <span>Matematika</span>
+            <div class="pbar"><div class="pbar-fill" style="--w:92%"></div></div>
+            <span>92</span>
+          </div>
+          <div class="progress-row">
+            <span>B. Indonesia</span>
+            <div class="pbar"><div class="pbar-fill" style="--w:88%"></div></div>
+            <span>88</span>
+          </div>
+          <div class="progress-row">
+            <span>Sains & Tech</span>
+            <div class="pbar"><div class="pbar-fill" style="--w:95%"></div></div>
+            <span>95</span>
+          </div>
+        </div>
+      </div>
+      <div class="visual-card float-card fc-1">
+        <div class="fc-icon">🏆</div>
+        <div class="fc-text">Lolos UI & ITB 2024</div>
+      </div>
+      <div class="visual-card float-card fc-2">
+        <div class="fc-icon">⭐</div>
+        <div class="fc-text">Rating 4.9 / 5.0</div>
+      </div>
+      <div class="visual-card float-card fc-3">
+        <div class="fc-icon">📚</div>
+        <div class="fc-text">500+ Modul Belajar</div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE TRUST -->
+  <div class="trust-bar">
+    <div class="marquee-track">
+      <span>Universitas Indonesia</span>
+      <span class="sep">✦</span>
+      <span>ITB Bandung</span>
+      <span class="sep">✦</span>
+      <span>UGM Yogyakarta</span>
+      <span class="sep">✦</span>
+      <span>Universitas Brawijaya</span>
+      <span class="sep">✦</span>
+      <span>UNPAD Bandung</span>
+      <span class="sep">✦</span>
+      <span>ITS Surabaya</span>
+      <span class="sep">✦</span>
+      <span>Universitas Airlangga</span>
+      <span class="sep">✦</span>
+      <span>Universitas Indonesia</span>
+      <span class="sep">✦</span>
+      <span>ITB Bandung</span>
+      <span class="sep">✦</span>
+      <span>UGM Yogyakarta</span>
+      <span class="sep">✦</span>
+      <span>Universitas Brawijaya</span>
+      <span class="sep">✦</span>
+      <span>UNPAD Bandung</span>
+      <span class="sep">✦</span>
+      <span>ITS Surabaya</span>
+      <span class="sep">✦</span>
+      <span>Universitas Airlangga</span>
+      <span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- PROGRAMS -->
+  <section class="programs" id="programs">
+    <div class="section-header reveal">
+      <div class="section-tag">Program Unggulan</div>
+      <h2>Pilih Program<br/><em>Sesuai Kebutuhanmu</em></h2>
+      <p>Dirancang khusus untuk setiap jenjang pendidikan dengan kurikulum terkini</p>
+    </div>
+    <div class="programs-grid">
+      <div class="program-card reveal" data-delay="0">
+        <div class="pc-icon">🎒</div>
+        <div class="pc-tag">SD & SMP</div>
+        <h3>Fondasi Kuat</h3>
+        <p>Membangun dasar akademik yang solid dengan metode belajar yang menyenangkan dan interaktif.</p>
+        <ul class="pc-list">
+          <li>Matematika & Sains Dasar</li>
+          <li>Bahasa Indonesia & Inggris</li>
+          <li>Persiapan Ujian Sekolah</li>
+          <li>Kelas Kecil (max 8 siswa)</li>
+        </ul>
+        <a href="#daftar" class="pc-btn">Daftar Program</a>
+        <div class="pc-glow"></div>
+      </div>
+      <div class="program-card featured reveal" data-delay="100">
+        <div class="pc-featured-tag">Terpopuler</div>
+        <div class="pc-icon">🔥</div>
+        <div class="pc-tag">SMA & SNBP/SNBT</div>
+        <h3>UTBK Intensif</h3>
+        <p>Program persiapan UTBK/SNBT intensif dengan simulasi try-out real dan analisis mendalam.</p>
+        <ul class="pc-list">
+          <li>TPS & TKA Lengkap</li>
+          <li>100+ Soal Try-Out / Bulan</li>
+          <li>Mentoring Pribadi</li>
+          <li>Garansi Lulus PTN</li>
+        </ul>
+        <a href="#daftar" class="pc-btn">Daftar Program</a>
+        <div class="pc-glow"></div>
+      </div>
+      <div class="program-card reveal" data-delay="200">
+        <div class="pc-icon">💻</div>
+        <div class="pc-tag">Online & Mandiri</div>
+        <h3>Belajar Fleksibel</h3>
+        <p>Akses ratusan video pembelajaran berkualitas kapan saja dan di mana saja sesuai jadwalmu.</p>
+        <ul class="pc-list">
+          <li>500+ Video HD Materi</li>
+          <li>Quiz Interaktif</li>
+          <li>Forum Diskusi 24/7</li>
+          <li>Akses Seumur Hidup</li>
+        </ul>
+        <a href="#daftar" class="pc-btn">Daftar Program</a>
+        <div class="pc-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why" id="why">
+    <div class="why-left reveal">
+      <div class="section-tag">Mengapa Kami?</div>
+      <h2>Metode Belajar<br/><em>Berbasis Sains</em></h2>
+      <p>Pendekatan kami menggabungkan psikologi pendidikan modern dengan teknologi terkini untuk hasil yang terukur dan konsisten.</p>
+      <a href="#daftar" class="btn-primary">
+        Coba Gratis 7 Hari
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="why-right">
+      <div class="feature-item reveal" data-delay="0">
+        <div class="fi-icon">🧠</div>
+        <div class="fi-body">
+          <h4>Adaptive Learning AI</h4>
+          <p>Sistem kami menyesuaikan materi otomatis berdasarkan kekuatan dan kelemahan tiap siswa secara real-time.</p>
+        </div>
+      </div>
+      <div class="feature-item reveal" data-delay="100">
+        <div class="fi-icon">👨‍🏫</div>
+        <div class="fi-body">
+          <h4>Pengajar Berpengalaman</h4>
+          <p>Semua pengajar kami adalah lulusan PTN terbaik dengan pengalaman mengajar minimal 5 tahun.</p>
+        </div>
+      </div>
+      <div class="feature-item reveal" data-delay="200">
+        <div class="fi-icon">📊</div>
+        <div class="fi-body">
+          <h4>Laporan Progres Detail</h4>
+          <p>Orang tua dapat memantau perkembangan belajar anak secara transparan melalui dashboard online.</p>
+        </div>
+      </div>
+      <div class="feature-item reveal" data-delay="300">
+        <div class="fi-icon">🛡️</div>
+        <div class="fi-body">
+          <h4>Garansi Hasil Belajar</h4>
+          <p>Jika nilai tidak meningkat dalam 3 bulan, kami kembalikan biaya kursus sepenuhnya—tanpa syarat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header reveal">
+      <div class="section-tag">Kata Mereka</div>
+      <h2>Kisah Sukses<br/><em>Alumni Kami</em></h2>
+    </div>
+    <div class="testi-slider">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Berkat Cerdas Academy, saya berhasil masuk Kedokteran UI! Pengajarnya sabar dan metodenya sangat efektif. Nilai UTBK saya naik 150 poin dalam 6 bulan."</p>
+          <div class="testi-author">
+            <div class="ta-avatar" style="background: linear-gradient(135deg,#f093fb,#f5576c)">AR</div>
+            <div>
+              <div class="ta-name">Anisa Rahmawati</div>
+              <div class="ta-info">FK UI 2024 · Asal: SMAN 1 Jakarta</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Try-out di sini levelnya mirip banget sama soal asli UTBK. Analisis soalnya sangat membantu saya memahami pola soal. Alhamdulillah lolos ITB Teknik Informatika!"</p>
+          <div class="testi-author">
+            <div class="ta-avatar" style="background: linear-gradient(135deg,#4facfe,#00f2fe)">BP</div>
+            <div>
+              <div class="ta-name">Bagas Pratama</div>
+              <div class="ta-info">Teknik Informatika ITB 2024</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Kelas online-nya sangat berkualitas! Bisa ulang-ulang video materi yang belum paham. Pengajarnya juga responsif di forum diskusi. Worth every rupiah!"</p>
+          <div class="testi-author">
+            <div class="ta-avatar" style="background: linear-gradient(135deg,#43e97b,#38f9d7)">DN</div>
+            <div>
+              <div class="ta-name">Dewi Nuraini</div>
+              <div class="ta-info">Manajemen UGM 2024</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Anak saya yang sempat tidak percaya diri dalam pelajaran Matematika kini jadi juara kelas. Metode pengajaran yang menyenangkan membuat dia semangat belajar!"</p>
+          <div class="testi-author">
+            <div class="ta-avatar" style="background: linear-gradient(135deg,#fa709a,#fee140)">SW</div>
+            <div>
+              <div class="ta-name">Siti Wahyuni</div>
+              <div class="ta-info">Orang Tua Siswa SMP</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Mentor privat di sini benar-benar paham kebutuhan saya. Dalam 3 bulan nilai Fisika saya naik dari 60 ke 90. Sangat direkomendasikan untuk yang mau masuk ITS!"</p>
+          <div class="testi-author">
+            <div class="ta-avatar" style="background: linear-gradient(135deg,#a18cd1,#fbc2eb)">RH</div>
+            <div>
+              <div class="ta-name">Rizky Hidayat</div>
+              <div class="ta-info">Teknik Mesin ITS 2023</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-controls">
+        <button class="testi-btn" id="prevBtn" aria-label="Previous">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <div class="testi-dots" id="testiDots"></div>
+        <button class="testi-btn" id="nextBtn" aria-label="Next">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="section-header reveal">
+      <div class="section-tag">Investasi Terbaik</div>
+      <h2>Paket Harga<br/><em>Terjangkau & Berkualitas</em></h2>
+      <p>Pilih paket yang sesuai dengan kebutuhan dan anggaran kamu</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card reveal" data-delay="0">
+        <div class="price-label">Starter</div>
+        <div class="price-num"><span>Rp</span>299<span class="price-k">K</span></div>
+        <div class="price-period">/ bulan</div>
+        <ul class="price-features">
+          <li>✓ 4x Pertemuan / Bulan</li>
+          <li>✓ Akses Modul Digital</li>
+          <li>✓ 2x Try-Out / Bulan</li>
+          <li>✓ Forum Diskusi</li>
+          <li class="muted">✗ Mentoring Pribadi</li>
+          <li class="muted">✗ Laporan Orang Tua</li>
+        </ul>
+        <a href="#daftar" class="price-btn outline">Pilih Paket</a>
+      </div>
+      <div class="pricing-card featured reveal" data-delay="100">
+        <div class="price-best">Best Value</div>
+        <div class="price-label">Intensif</div>
+        <div class="price-num"><span>Rp</span>599<span class="price-k">K</span></div>
+        <div class="price-period">/ bulan</div>
+        <ul class="price-features">
+          <li>✓ 8x Pertemuan / Bulan</li>
+          <li>✓ Akses Modul Digital</li>
+          <li>✓ Try-Out Tidak Terbatas</li>
+          <li>✓ Forum Diskusi 24/7</li>
+          <li>✓ Mentoring Pribadi</li>
+          <li>✓ Laporan Orang Tua</li>
+        </ul>
+        <a href="#daftar" class="price-btn solid">Pilih Paket</a>
+      </div>
+      <div class="pricing-card reveal" data-delay="200">
+        <div class="price-label">Premium</div>
+        <div class="price-num"><span>Rp</span>999<span class="price-k">K</span></div>
+        <div class="price-period">/ bulan</div>
+        <ul class="price-features">
+          <li>✓ Kelas Privat 1-on-1</li>
+          <li>✓ Jadwal Fleksibel</li>
+          <li>✓ Try-Out Tidak Terbatas</li>
+          <li>✓ Konsultasi Kampus</li>
+          <li>✓ Mentoring Eksklusif</li>
+          <li>✓ Garansi Masuk PTN</li>
+        </ul>
+        <a href="#daftar" class="price-btn outline">Pilih Paket</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / DAFTAR -->
+  <section class="cta-section" id="daftar">
+    <div class="cta-bg">
+      <div class="orb orb-cta1"></div>
+      <div class="orb orb-cta2"></div>
+    </div>
+    <div class="cta-content reveal">
+      <div class="section-tag light">Mulai Sekarang</div>
+      <h2>Jadilah Bagian dari<br/><em>Keluarga Cerdas Academy</em></h2>
+      <p>Daftarkan dirimu sekarang dan dapatkan sesi konsultasi gratis bersama mentor terbaik kami</p>
+      <form class="cta-form" id="ctaForm" onsubmit="handleForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukkan nama kamu" required />
+          </div>
+          <div class="form-group">
+            <label>Nomor WhatsApp</label>
+            <input type="tel" placeholder="08xxxxxxxxxx" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Jenjang Pendidikan</label>
+            <select required>
+              <option value="" disabled selected>Pilih jenjang</option>
+              <option>SD</option>
+              <option>SMP</option>
+              <option>SMA / Persiapan UTBK</option>
+              <option>Kuliah / Lainnya</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Program Minat</label>
+            <select required>
+              <option value="" disabled selected>Pilih program</option>
+              <option>Fondasi Kuat (SD & SMP)</option>
+              <option>UTBK Intensif</option>
+              <option>Belajar Online Fleksibel</option>
+              <option>Kelas Privat Premium</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn-submit">
+          <span>Daftar Konsultasi Gratis</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+      <div class="cta-note">🔒 Data kamu aman. Tidak ada spam. Kami menghubungi dalam 1x24 jam.</div>
+      <div id="formSuccess" class="form-success" style="display:none">
+        🎉 Pendaftaran berhasil! Tim kami akan menghubungi kamu segera.
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Cerdas<em>Academy</em></span>
+        </div>
+        <p>Mewujudkan potensi terbaik setiap siswa melalui bimbingan belajar berkualitas tinggi.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" class="social-btn">IG</a>
+          <a href="#" aria-label="YouTube" class="social-btn">YT</a>
+          <a href="#" aria-label="TikTok" class="social-btn">TK</a>
+          <a href="#" aria-label="WhatsApp" class="social-btn">WA</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="fl-col">
+          <h5>Program</h5>
+          <a href="#">SD & SMP</a>
+          <a href="#">SMA Reguler</a>
+          <a href="#">UTBK Intensif</a>
+          <a href="#">Kelas Online</a>
+          <a href="#">Privat 1-on-1</a>
+        </div>
+        <div class="fl-col">
+          <h5>Perusahaan</h5>
+          <a href="#">Tentang Kami</a>
+          <a href="#">Tim Pengajar</a>
+          <a href="#">Blog Edukatif</a>
+          <a href="#">Karier</a>
+          <a href="#">Kontak</a>
+        </div>
+        <div class="fl-col">
+          <h5>Hubungi Kami</h5>
+          <a href="tel:02112345678">📞 (021) 1234-5678</a>
+          <a href="mailto:halo@cerdasacademy.id">✉️ halo@cerdasacademy.id</a>
+          <a href="#">📍 Jl. Pendidikan No. 10,<br/>Jakarta Selatan</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Cerdas Academy. Semua hak dilindungi.</p>
+      <div class="footer-legal">
+        <a href="#">Kebijakan Privasi</a>
+        <a href="#">Syarat & Ketentuan</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/6281234567890?text=Halo%20Cerdas%20Academy%2C%20saya%20ingin%20info%20lebih%20lanjut" class="wa-float" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
